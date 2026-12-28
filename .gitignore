@@ -1,0 +1,21 @@
+# Fichiers internes et confidentiels
+INTERNAL_NOTE.txt
+**/INTERNAL_NOTE.txt
+
+# Environnement Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Fichiers système et éditeurs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secrets locaux
+.env
+.env.*
+!.env.example
